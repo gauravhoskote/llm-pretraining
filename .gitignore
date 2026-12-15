@@ -1,0 +1,23 @@
+# Colab bundle (rebuilt by package_for_colab.sh)
+colab_bundle.zip
+
+# Python
+.myvenv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Training outputs
+*.pt
+*.pt.tmp
+progress.json
+dataset_index.json
+epoch-*/
+
+# Data (no longer used by the driver; re-download if needed)
+input.txt
+
+# OS / editor
+.DS_Store
+.vscode/
